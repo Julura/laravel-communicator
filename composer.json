@@ -1,0 +1,48 @@
+{
+    "name": "julura/laravel-communicator",
+    "description": "Laravel notification channel for the Communicator (sndng.co.za) email/SMS API, with drop-in overrides for the built-in password-reset and email-verification notifications.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "notifications", "notification-channel", "communicator", "email", "sms"],
+    "authors": [
+        {
+            "name": "Julura"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/contracts": "^11.0|^12.0",
+        "illuminate/http": "^11.0|^12.0",
+        "illuminate/notifications": "^11.0|^12.0",
+        "illuminate/support": "^11.0|^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^9.0|^10.0",
+        "pestphp/pest": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Julura\\LaravelCommunicator\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Julura\\LaravelCommunicator\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Julura\\LaravelCommunicator\\CommunicatorServiceProvider"
+            ]
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
